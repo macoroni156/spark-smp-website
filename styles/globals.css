@@ -1,0 +1,16 @@
+/* Reset default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: white;
+  /* Background is handled inline in page.tsx */
+}
+
+a {
+  text-decoration: none;
+}
